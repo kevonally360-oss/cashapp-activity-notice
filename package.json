@@ -1,0 +1,9 @@
+{
+  "name": "cash-app-activity-notice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent Cash App activity notice generator with truthful email wording",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "resend": "^4.1.2"}
+}
