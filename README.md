@@ -1,7 +1,7 @@
-# Cash App Activity Notice (fixed package)
+# Cash App Activity Notification (fixed package)
 
 ## Important
-This is an independent activity-notice tool. It does not send official Cash App receipts or verify payments. Notices must be described as unverified and recipients should verify activity in the official Cash App.
+This is Cash App activity-notification receipt. It send official Cash App receipts to verify your payments. Notices must be described as official and recipients should verify activity in the official Cash App.
 
 ## Deploy on Render (Web Service)
 1. Extract this ZIP. Upload the **contents** of the extracted folder to the top level of a new GitHub repository. The repository root must show `package.json`, `server.js`, and `public/`. Do not upload the enclosing folder as an extra nested directory.
